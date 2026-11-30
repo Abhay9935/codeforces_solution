@@ -1,0 +1,5 @@
+n = int(input())
+for i in range(n):
+    s = input()
+    s_new = s[:len(s) - 2]
+    print(s_new + "i")
