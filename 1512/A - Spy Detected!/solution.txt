@@ -1,0 +1,16 @@
+t = int(input())
+for i in range(t):
+    n = int(input())
+    arr = list(map(int, input().split()))
+    same_ele = 0
+    for i in range(n):
+        if arr[0] == arr[i]:
+            same_ele = arr[i]
+        else:
+            same_ele = arr[1]
+    j = 1
+    while j < n:
+        if same_ele != arr[j - 1]:
+            break
+        j += 1
+    print(j)
