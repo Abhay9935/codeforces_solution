@@ -1,0 +1,14 @@
+t = int(input())
+for i in range(t):
+    n = int(input())
+    keys = list(map(int, input().split()))
+    white = []
+    for j in range(n):
+        if keys[j] == 1:
+            white.append(keys[j])
+        if keys[j] % 3 != 2:
+            white.append(keys[j])
+    if white:
+        print(min(white))
+    else:
+        print("-1")
