@@ -1,0 +1,14 @@
+t = int(input())
+for i in range(t):
+    n = int(input())
+    bananas = list(map(int, input().split()))
+    steps = 0
+    current_box = 0  
+    position = [0] * (n + 1)
+    for j in range(n):
+        position[bananas[j]] = j  
+    for count in range(n, 0, -1):
+        next_box = position[count]
+        steps += abs(next_box - current_box)
+        current_box = next_box
+    print(steps)
