@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 91 | 18 |
+| 92 | 18 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (3)
+- [Uncategorized](#uncategorized) (4)
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (11)
@@ -46,6 +46,7 @@
 | 2286A | [Minutes Before the New Year](https://codeforces.com/contest/2286/problem/A) | Unrated | [Kotlin 1.7](https://github.com/Abhay9935/codeforces_solution/blob/HEAD/2286/A%20-%20Minutes%20Before%20the%20New%20Year/solution.txt) |
 | 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [PyPy 3-64](https://github.com/Abhay9935/codeforces_solution/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.txt) |
 | 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [PyPy 3-64](https://github.com/Abhay9935/codeforces_solution/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.txt) |
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [PyPy 3-64](https://github.com/Abhay9935/codeforces_solution/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.txt) |
 
 ### binary search
 
