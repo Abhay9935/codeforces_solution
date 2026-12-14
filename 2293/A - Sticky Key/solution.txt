@@ -1,0 +1,16 @@
+t = int(input())
+ 
+for i in range(t):
+    n = int(input())
+    s = input()
+    count = 0
+    k = 0
+    while k < n:
+        if s[k] == s[k + 1]:
+            count += 1
+            while k < n and s[k] == s[k + 1]:
+                k += 1
+ 
+        k += 1
+ 
+    print(count)
