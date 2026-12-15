@@ -1,0 +1,15 @@
+t = int(input())
+for _ in range(t):
+    n, x = map(int, input().split())
+    a = list(map(int, input().split()))
+    prefix_max = 0
+    original_cost = 0
+    start_cost = x
+    answers = []
+    for num in a:
+        prefix_max = max(prefix_max, num)
+        original_cost += prefix_max
+        start_cost += max(x, prefix_max)
+        end_cost = original_cost + max(x, prefix_max)
+        answers.append(max(start_cost, end_cost))
+    print(*answers)
